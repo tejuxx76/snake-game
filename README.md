@@ -57,25 +57,25 @@ The game was created as part of my Python learning journey and upgraded with adv
 
 ## Start Screen
 
-![Start Screen](assets/images/1.start.png)
+![Start Screen](dist/assets/images/1.start.png)
 
 ---
 
 ## Gameplay
 
-![Gameplay](assets/images/2.run.png)
+![Gameplay](dist/assets/images/2.run.png)
 
 ---
 
 ## Game Over Screen
 
-![Game Over](assets/images/3.lost.png)
+![Game Over](dist/assets/images/3.lost.png)
 
 ---
 
 ## Win Screen
 
-![Win Screen](assets/images/4.win.png)
+![Win Screen](dist/assets/images/4.win.png)
 
 
 ---
