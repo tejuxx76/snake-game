@@ -76,3 +76,9 @@ The game was created as part of my Python learning journey and upgraded with adv
 ## Win Screen
 
 ![Win Screen](assets/images/4.win.png)
+
+
+---
+## 📝 Note
+
+The level targets shown in the screenshots were temporarily reduced for testing and documentation purposes. The original game includes higher target scores, multiple difficulty levels, and progressive speed increases.

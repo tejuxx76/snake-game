@@ -11,11 +11,11 @@ import pygame
 
 pygame.mixer.init()
 
-eat_sound = pygame.mixer.Sound("assets/sounds/eat.mp3")
-gameover_sound = pygame.mixer.Sound("assets/sounds/game_over.mp3")
-levelup_sound = pygame.mixer.Sound("assets/sounds/levelup.mp3")
-win_sound = pygame.mixer.Sound("assets/sounds/win.mp3")
-start_sound = pygame.mixer.Sound("assets/sounds/start.mp3")
+eat_sound = pygame.mixer.Sound("dist/assets/sounds/eat.mp3")
+gameover_sound = pygame.mixer.Sound("dist/assets/sounds/game_over.mp3")
+levelup_sound = pygame.mixer.Sound("dist/assets/sounds/levelup.mp3")
+win_sound = pygame.mixer.Sound("dist/assets/sounds/win.mp3")
+start_sound = pygame.mixer.Sound("dist/assets/sounds/start.mp3")
 
 # ---------------- SCREEN SETUP ---------------- #
 
